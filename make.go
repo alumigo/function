@@ -1,6 +1,6 @@
 package function
 
-func Generic[T any]() T {
+func Make[T any]() T {
 
 	return *new(T)
 }
