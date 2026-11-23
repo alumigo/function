@@ -1,6 +1,6 @@
 package function
 
-func Make[T any]() T {
+func Make[T any]() (result T) {
 
-	return *new(T)
+	return result
 }
